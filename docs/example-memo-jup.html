@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token memo: Jupiter</title>
+<style>
+body{font-family:Georgia,serif;background:#f7f4ec;color:#1d1a14;margin:0;
+padding:48px 20px}
+main{max-width:860px;margin:0 auto;background:#fffdf7;border:1px solid #ddd3bd;
+border-radius:10px;padding:40px 44px;box-shadow:0 2px 14px rgba(60,50,20,.08)}
+h1{font-size:30px;margin:0 0 8px} h2{font-size:20px;margin:30px 0 10px;
+border-bottom:1px solid #e5dcc4;padding-bottom:6px}
+p,li{line-height:1.55} code{font-family:ui-monospace,Menlo,monospace;
+background:#f1ead8;padding:2px 6px;border-radius:4px}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:14px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid #e5dcc4;
+vertical-align:top} th{background:#f7f1de}
+td:nth-child(2){font-family:ui-monospace,Menlo,monospace;white-space:nowrap}
+a{color:#1a6b4a}
+footer{max-width:860px;margin:14px auto 0;color:#6b6250;font-size:13px}
+</style></head><body><main><h1>Token memo: Jupiter (JUP)</h1>
+<p>Generated 2026-12-14 11:52 UTC. Every figure names the endpoint it came from. Missing data is shown as &#x27;not returned&#x27;, never estimated.</p>
+<table><thead><tr><th>Figure</th><th>Value</th><th>Source</th></tr></thead><tbody>
+<tr><td>Price (USD)</td><td>$0.19918</td><td>CoinGecko /coins/{id} market_data.current_price</td></tr>
+<tr><td>Market cap (USD)</td><td>$661,155,395</td><td>CoinGecko market_data.market_cap</td></tr>
+<tr><td>24h volume (USD)</td><td>$31,488,687</td><td>CoinGecko market_data.total_volume</td></tr>
+<tr><td>24h / 7d / 30d change</td><td>-1.80% / -6.25% / -22.90%</td><td>CoinGecko market_data.price_change_percentage_*</td></tr>
+<tr><td>All-time high (USD)</td><td>$2.00 (-90.04% from ATH)</td><td>CoinGecko market_data.ath</td></tr>
+<tr><td>Circulating supply</td><td>3,319,369,204.37</td><td>CoinGecko market_data.circulating_supply</td></tr>
+<tr><td>Total supply</td><td>6,861,485,413.2057</td><td>CoinGecko market_data.total_supply</td></tr>
+<tr><td>7d high / low (USD)</td><td>$0.21351 / $0.186552</td><td>CoinGecko /coins/{id}/market_chart?days=7</td></tr>
+<tr><td>Onchain mint supply</td><td>6,861,485,325.9917</td><td>Solana RPC getTokenSupply</td></tr>
+<tr><td>Mint authority</td><td>none (revoked)</td><td>Solana RPC getAccountInfo, SPL mint layout</td></tr>
+<tr><td>Freeze authority</td><td>none (revoked)</td><td>Solana RPC getAccountInfo, SPL mint layout</td></tr>
+</tbody></table>
+<p>7d price shape (CoinGecko market_chart): <code>█▆▅▅▄▄▅▅▅▄▄▄▄▃▃▄▄▇▄▅▆▆▆▆▅▅▄▃▃▂▂▁▂▁▂▂▃▃▄▃▃▃▃▆▅▅▆▆</code></p>
+<h2>Same-category comparables (Decentralized Exchange (DEX))</h2>
+<table><thead><tr><th>Token</th><th>Price</th><th>Market cap</th><th>24h volume</th><th>24h %</th></tr></thead><tbody>
+<tr><td>HYPE</td><td>$61.72</td><td>$14,660,949,101</td><td>$607,886,605</td><td>+1.64%</td></tr>
+<tr><td>UNI</td><td>$4.00</td><td>$2,423,924,451</td><td>$173,437,116</td><td>+1.41%</td></tr>
+<tr><td>ASTER</td><td>$0.391037</td><td>$989,276,907</td><td>$43,711,618</td><td>-2.19%</td></tr>
+<tr><td>PUMP</td><td>$0.00246685</td><td>$861,491,440</td><td>$38,990,299</td><td>+2.13%</td></tr>
+<tr><td>CAKE</td><td>$1.40</td><td>$526,781,252</td><td>$26,017,844</td><td>-0.88%</td></tr>
+</tbody></table>
+<p>Source: CoinGecko /coins/markets?category=... (top by market cap, this token excluded).</p>
+<h2>Derived checks (formula shown)</h2>
+<ul>
+<li>Turnover = 24h volume / market cap = 0.0476</li>
+<li>Circulating share = circulating / total supply = 48.4%</li>
+<li>7d volatility = stdev of log returns between the hourly points CoinGecko returned = 0.0087</li>
+<li>Category median turnover (top peers) = 0.0453; this token trades at 1.05x that median.</li>
+<li>Supply cross-check: CoinGecko total 6,861,485,413.2057 vs onchain 6,861,485,325.9917 (gap 0.00%).</li>
+</ul>
+<h2>Flags</h2>
+<ul>
+<li>⚠ Low float: only 48.4% of total supply circulates; future unlocks can dilute holders.</li>
+</ul>
+<h2>Data that could not be fetched</h2>
+<ul>
+<li>Solana RPC getTokenLargestAccounts not fetched: HTTP Error 429: Too Many Requests</li>
+</ul>
+<h2>Sources</h2>
+<ul>
+<li>https://api.coingecko.com/api/v3/coins/jupiter-exchange-solana?localization=false&amp;tickers=false&amp;community_data=false&amp;developer_data=false</li>
+<li>https://api.coingecko.com/api/v3/coins/jupiter-exchange-solana/market_chart?vs_currency=usd&amp;days=7</li>
+<li>https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&amp;category=decentralized-exchange&amp;order=market_cap_desc&amp;per_page=8&amp;page=1</li>
+<li>Solana RPC getTokenSupply + getAccountInfo + getTokenLargestAccounts (public mainnet-beta; any call that failed is listed above)</li>
+</ul>
+<p>Market data by <a href="https://www.coingecko.com">CoinGecko</a>. Onchain data via public Solana RPC. This memo is research tooling, not financial advice.</p></main>
+<footer>Market data by <a href="https://www.coingecko.com">CoinGecko</a> ·
+Onchain data via public Solana RPC · Generated by Token Memo Agent</footer>
+</body></html>
